@@ -1,17 +1,15 @@
 {
-    "geode": "5.6.1",
+    "geode": "6.1.0",
     "gd": {
-        "win": "2.2081",
-        "mac": "2.2081"
+        "win": "2.2091",
+        "mac": "2.2091"
     },
     "id": "ninkaz.middle-click-panning",
     "name": "Middle Click Panning",
     "version": "v1.0.3",
     "developer": "NinKaz",
     "description": "Make moving through the editor easier",
-    "tags": [
-        "editor", "enhancement", "offline"
-    ],
+    "tags": ["editor", "enhancement", "offline"],
     "links": {
         "source": "https://github.com/flurrybun/middle-click-panning"
     },
