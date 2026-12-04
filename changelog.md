@@ -1,3 +1,7 @@
+# 1.0.4
+
+- Updated to Geode v6 (2.2091)
+
 # 1.0.3
 
 - Fixed some objects lagging behind by a frame when panning
